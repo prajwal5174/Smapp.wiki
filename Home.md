@@ -1,1 +1,1 @@
-# Welcome to the Smapp Wiki!
+# Project Documentation for the Smapp App
